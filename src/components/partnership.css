@@ -282,3 +282,73 @@
 .partnership-page :is(p, li, dd, blockquote, figcaption, address) {
   line-height: 1.5;
 }
+
+@media (max-width: 640px) {
+  .partnership-intro {
+    padding-block: 2.5rem;
+  }
+
+  .partnership-logos {
+    margin-bottom: 1.2rem;
+  }
+
+  .partnership-logo-card {
+    height: 4rem;
+  }
+
+  .partnership-intro h1 {
+    margin: 0.6rem 0 0.8rem;
+    font-size: clamp(2rem, 8.5vw, 2.7rem);
+  }
+
+  .partnership-lead {
+    font-size: 0.9rem;
+    line-height: 1.55;
+  }
+
+  .partnership-contact-link {
+    margin-top: 1rem;
+  }
+
+  .partnership-areas,
+  .partnership-roles {
+    padding-block: 2.25rem;
+  }
+
+  .partnership-section-heading {
+    margin-bottom: 1.1rem;
+  }
+
+  .partnership-section-heading h2 {
+    font-size: clamp(1.75rem, 8vw, 2.2rem);
+  }
+
+  .partnership-area-list li {
+    padding-block: 0.65rem;
+    font-size: 0.84rem;
+    line-height: 1.45;
+  }
+
+  .partnership-role-grid {
+    gap: 0.75rem;
+  }
+
+  .partnership-role {
+    padding: 1rem;
+  }
+
+  .partnership-role h3 {
+    margin-bottom: 0.8rem;
+    font-size: 1.3rem;
+  }
+
+  .partnership-role ul {
+    gap: 0.5rem;
+    font-size: 0.82rem;
+    line-height: 1.5;
+  }
+
+  .partnership-legal-note {
+    padding-block: 1rem 1.5rem;
+  }
+}

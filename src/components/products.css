@@ -618,6 +618,144 @@
   background: #e6ecdf;
 }
 
+@media (max-width: 640px) {
+  .products-intro {
+    padding: 2.25rem 0 1.5rem;
+  }
+
+  .products-intro h1 {
+    margin: 0.6rem auto 0.75rem;
+    font-size: clamp(2.15rem, 9vw, 2.7rem);
+  }
+
+  .products-lead {
+    font-size: 0.88rem;
+    line-height: 1.55;
+  }
+
+  .products-primary-link {
+    margin-top: 1rem;
+  }
+
+  .products-category-section {
+    padding-block: 2rem;
+  }
+
+  .products-section-heading {
+    gap: 0.75rem;
+    margin-bottom: 1.1rem;
+  }
+
+  .products-section-heading h2,
+  .products-contact h2 {
+    font-size: clamp(1.75rem, 8vw, 2.2rem);
+  }
+
+  .products-category-heading-actions > p {
+    font-size: 0.78rem;
+    line-height: 1.5;
+  }
+
+  .products-category-card {
+    width: clamp(16rem, 86vw, 24rem);
+    grid-template-columns: minmax(5.5rem, 0.7fr) minmax(0, 1.3fr);
+  }
+
+  .products-category-image {
+    min-height: 8.5rem;
+  }
+
+  .products-category-copy {
+    padding: 0.75rem;
+  }
+
+  .products-category-copy > strong {
+    font-size: 1.15rem;
+  }
+
+  .products-category-copy > span:not(.products-category-count) {
+    margin-top: 0.35rem;
+    font-size: 0.7rem;
+    line-height: 1.45;
+  }
+
+  .products-category-count {
+    padding-top: 0.7rem;
+    font-size: 0.67rem;
+  }
+
+  .products-catalog {
+    padding-block: 2.25rem;
+  }
+
+  .products-grid {
+    gap: 0.65rem;
+  }
+
+  .product-card {
+    display: grid;
+    grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  }
+
+  .product-card-image {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 1;
+    align-self: center;
+  }
+
+  .product-card-icon {
+    right: 0.5rem;
+    bottom: 0.5rem;
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .product-card-content {
+    min-height: 0;
+    justify-content: center;
+    padding: 0.75rem;
+  }
+
+  .product-card-category {
+    margin-bottom: 0.3rem;
+    font-size: 0.58rem;
+  }
+
+  .product-card h3 {
+    font-size: 1rem;
+    line-height: 1.15;
+  }
+
+  .product-card p {
+    margin: 0.35rem 0 0.45rem;
+    font-size: 0.68rem;
+    line-height: 1.45;
+  }
+
+  .product-reference-price {
+    margin: 0.25rem 0 0.55rem;
+    font-size: 0.88rem;
+  }
+
+  .products-note {
+    margin-top: 0.8rem;
+    font-size: 0.68rem;
+    line-height: 1.5;
+  }
+
+  .products-contact {
+    gap: 1rem;
+    padding-block: 2rem;
+  }
+
+  .products-contact p:last-child {
+    margin-top: 0.55rem;
+    font-size: 0.78rem;
+    line-height: 1.5;
+  }
+}
+
 .products-category-tabs {
   display: flex;
   flex-wrap: wrap;

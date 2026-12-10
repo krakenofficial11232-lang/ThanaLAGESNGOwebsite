@@ -165,7 +165,7 @@ export const MinimalContact: React.FC<MinimalContactProps> = ({ initialNotes = '
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto mb-12">
+        <div className="text-center max-w-2xl mx-auto mb-7 sm:mb-12">
           <div className="contact-kicker mb-3 inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs font-semibold uppercase tracking-wider">
             <MapPin className="h-3.5 w-3.5" />
             <span>Landscape &amp; agriculture enquiries · Kerala</span>
@@ -181,16 +181,16 @@ export const MinimalContact: React.FC<MinimalContactProps> = ({ initialNotes = '
         <div className="contact-shell rounded-[1.75rem] border p-4 shadow-[0_24px_70px_rgba(31,58,44,0.10)] sm:p-7 lg:p-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             
-            <div className="office-panel lg:col-span-5 space-y-6 rounded-2xl p-6 sm:p-7">
+            <div className="office-panel lg:col-span-5 space-y-4 rounded-2xl p-4 sm:space-y-6 sm:p-7">
               <div>
                 <p className="office-eyebrow text-[10px] font-bold uppercase tracking-[0.18em]">Thanal &amp; AGES Consortium · Kerala</p>
                 <h3 className="office-heading mt-2 font-serif text-2xl font-semibold sm:text-3xl">
                   Start with a conversation
                 </h3>
-                <p className="office-copy mt-3 text-xs leading-6 sm:text-sm">
+                <p className="office-copy mt-3 text-xs leading-5 sm:text-sm sm:leading-6">
                   Tell us where the site is and what you hope to change. We’ll help work out a sensible next step.
                 </p>
-                <p className="office-copy mt-3 text-xs leading-6 sm:text-sm">
+                <p className="office-copy mt-3 text-xs leading-5 sm:text-sm sm:leading-6">
                   Thanal handles landscape planning and site delivery, while AGES supports outreach and project coordination.
                 </p>
               </div>
@@ -200,7 +200,7 @@ export const MinimalContact: React.FC<MinimalContactProps> = ({ initialNotes = '
                   href={whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="office-contact-link group flex items-center justify-between rounded-xl border p-3.5 transition-colors"
+                  className="office-contact-link group flex items-center justify-between rounded-xl border p-3 transition-colors sm:p-3.5"
                 >
                   <div className="flex items-center gap-3">
                     <MessageCircle className="office-contact-icon h-5 w-5 shrink-0" />
@@ -214,7 +214,7 @@ export const MinimalContact: React.FC<MinimalContactProps> = ({ initialNotes = '
 
                 <a
                   href="tel:+919446394165"
-                  className="office-contact-link group flex items-center justify-between rounded-xl border p-3.5 transition-colors"
+                  className="office-contact-link group flex items-center justify-between rounded-xl border p-3 transition-colors sm:p-3.5"
                 >
                   <div className="flex items-center gap-3">
                     <Phone className="office-contact-icon h-5 w-5 shrink-0" />
@@ -228,7 +228,7 @@ export const MinimalContact: React.FC<MinimalContactProps> = ({ initialNotes = '
 
                 <a
                   href="mailto:thanaltvm@gmail.com"
-                  className="office-contact-link group flex items-center justify-between rounded-xl border p-3.5 transition-colors"
+                  className="office-contact-link group flex items-center justify-between rounded-xl border p-3 transition-colors sm:p-3.5"
                 >
                   <div className="flex items-center gap-3">
                     <Mail className="office-contact-icon h-5 w-5 shrink-0" />
@@ -260,7 +260,7 @@ export const MinimalContact: React.FC<MinimalContactProps> = ({ initialNotes = '
               </p>
             </div>
 
-            <div className="inquiry-panel lg:col-span-7 rounded-2xl border p-6 sm:p-8 lg:p-9">
+            <div className="inquiry-panel lg:col-span-7 rounded-2xl border p-4 sm:p-8 lg:p-9">
               {submitted ? (
                 <div className="text-center py-8 space-y-4">
                   <div className="w-14 h-14 bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-400 rounded-full flex items-center justify-center mx-auto">
@@ -330,7 +330,7 @@ export const MinimalContact: React.FC<MinimalContactProps> = ({ initialNotes = '
                     </p>
                   </div>
 
-                  <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                  <div className="contact-field-grid grid grid-cols-1 gap-2 sm:grid-cols-2 sm:gap-3">
                     <div>
                       <label htmlFor="inquiry-name" className="inquiry-label mb-1 block text-xs font-semibold">
                         Name
@@ -362,7 +362,7 @@ export const MinimalContact: React.FC<MinimalContactProps> = ({ initialNotes = '
                     </div>
                   </div>
 
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div className="contact-field-grid grid grid-cols-1 gap-2 sm:grid-cols-2 sm:gap-3">
                     <div>
                       <label htmlFor="inquiry-phone" className="inquiry-label mb-1 block text-xs font-semibold">
                         Phone or WhatsApp
@@ -446,7 +446,7 @@ export const MinimalContact: React.FC<MinimalContactProps> = ({ initialNotes = '
                     </div>
                   </div>
 
-                  <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                  <div className="contact-field-grid grid grid-cols-1 gap-2 sm:grid-cols-2 sm:gap-3">
                     <div>
                       <label htmlFor="property-type" className="inquiry-label mb-1 block text-xs font-semibold">
                         Type of space

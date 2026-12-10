@@ -456,7 +456,10 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
                   className="service-deliverables"
                   hidden={!isExpanded}
                 >
-                  <p>Possible next steps</p>
+                  <p className="service-item-mobile-description">
+                    {service.description}
+                  </p>
+                  <p className="service-deliverables-heading">Possible next steps</p>
                   <ul>
                     {service.deliverables.map((item) => (
                       <li key={item}>

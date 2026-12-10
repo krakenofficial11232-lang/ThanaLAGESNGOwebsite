@@ -70,7 +70,7 @@ html {
 }
 
 body {
-  min-width: 320px;
+  min-width: 0;
   margin: 0;
   background-color: var(--site-cream);
   color: var(--site-ink);
@@ -2339,7 +2339,7 @@ section[aria-labelledby="clients-heading"] > div:first-child > p {
   display: none;
 }
 
-.service-deliverables > p:first-child {
+.service-deliverables-heading {
   margin: 0 0 0.7rem;
   color: #1f3a2c;
   font-size: 0.65rem;
@@ -3193,5 +3193,301 @@ section[aria-labelledby="clients-heading"] > div:first-child > p {
   pointer-events: none;
   opacity: 0;
   transform: translateY(10px) scale(0.96);
+}
+
+.service-item-mobile-description {
+  display: none;
+}
+
+@media (max-width: 639px) {
+  .company-intro-section,
+  .services-section,
+  .philosophy-section,
+  .project-process-section,
+  #showcase,
+  #transformation,
+  #studio,
+  #inquire {
+    padding-block: 2.75rem;
+  }
+
+  .company-intro-inner {
+    gap: 1.75rem;
+  }
+
+  .company-intro-copy h2 {
+    font-size: clamp(2rem, 9.5vw, 2.7rem);
+  }
+
+  .company-intro-description {
+    margin-top: 1rem;
+    line-height: 1.6;
+  }
+
+  .company-intro-meaning {
+    gap: 0.35rem 0.65rem;
+    margin-top: 1rem;
+    padding-top: 0.8rem;
+    font-size: 0.86rem;
+  }
+
+  .company-intro-metric {
+    min-height: 6.5rem;
+    padding: 0.85rem 0.75rem 0.75rem 0;
+  }
+
+  .company-intro-metric:nth-child(even) {
+    padding-left: 0.8rem;
+  }
+
+  .company-intro-metric dd {
+    font-size: clamp(1.5rem, 7vw, 2rem);
+  }
+
+  .company-intro-metric dt {
+    margin-top: 0.35rem;
+    font-size: 0.68rem;
+  }
+
+  .company-intro-metric p {
+    margin-top: 0.25rem;
+    font-size: 0.62rem;
+    line-height: 1.45;
+  }
+
+  .services-heading {
+    gap: 0.75rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .services-heading h2,
+  .philosophy-copy h2,
+  .project-process-heading h2 {
+    font-size: clamp(2rem, 9.5vw, 2.8rem);
+  }
+
+  .services-heading > p {
+    font-size: 0.78rem;
+    line-height: 1.55;
+  }
+
+  .service-item {
+    padding-block: 0.55rem 0.5rem;
+  }
+
+  .service-item-top,
+  .service-item-tag {
+    display: none;
+  }
+
+  .service-item h3 {
+    font-size: 1.15rem;
+    line-height: 1.2;
+  }
+
+  .service-item-description {
+    display: none;
+  }
+
+  .service-item-mobile-description {
+    display: block;
+    margin: 0 0 0.75rem;
+    color: #566657;
+    font-size: 0.72rem;
+    line-height: 1.5;
+    text-transform: none;
+    letter-spacing: normal;
+  }
+
+  .service-disclosure {
+    min-height: 44px;
+    padding-block: 0.55rem;
+    font-size: 0.68rem;
+  }
+
+  .service-deliverables {
+    padding: 0.75rem 0.8rem 0.7rem;
+  }
+
+  .services-note {
+    margin-top: 0.9rem;
+    line-height: 1.55;
+  }
+
+  .philosophy-layout {
+    gap: 1.5rem;
+  }
+
+  .philosophy-prose {
+    gap: 0.65rem;
+    margin-top: 0.85rem;
+    font-size: 0.78rem;
+    line-height: 1.6;
+  }
+
+  .philosophy-commitments {
+    gap: 0.75rem;
+    margin-top: 0.9rem;
+    padding-top: 0.75rem;
+  }
+
+  .philosophy-commitments strong {
+    font-size: 0.68rem;
+  }
+
+  .philosophy-commitments span {
+    font-size: 0.64rem;
+    line-height: 1.45;
+  }
+
+  .philosophy-pillar {
+    padding: 0.9rem 0.8rem;
+  }
+
+  .philosophy-pillar h3 {
+    margin: 0.75rem 0 0.35rem;
+    font-size: 1.05rem;
+  }
+
+  .philosophy-pillar p {
+    font-size: 0.65rem;
+    line-height: 1.5;
+  }
+
+  #showcase .project-gallery-heading {
+    gap: 0.75rem;
+    margin-bottom: 1.25rem;
+  }
+
+  #showcase .project-gallery-heading p {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+  #showcase .project-gallery-filters {
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.5rem;
+  }
+
+  #clients {
+    padding-block: 1.5rem;
+  }
+
+  #clients > div:first-child {
+    margin-bottom: 0.9rem;
+  }
+
+  .transformation-heading {
+    margin-bottom: 0.9rem;
+  }
+
+  .transformation-intro {
+    margin-top: 0.65rem;
+    line-height: 1.55;
+  }
+
+  .transformation-frame {
+    aspect-ratio: 3 / 2;
+  }
+
+  .project-process-heading {
+    margin-bottom: 1.25rem;
+  }
+
+  .project-process-heading > p:last-child {
+    margin-top: 0.75rem;
+    font-size: 0.78rem;
+    line-height: 1.6;
+  }
+
+  .project-process-card,
+  .project-process-card:first-child {
+    padding-block: 0.8rem 0.6rem;
+  }
+
+  .project-process-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .project-process-card p {
+    font-size: 0.7rem;
+    line-height: 1.55;
+  }
+
+  .project-process-card > div {
+    margin-top: 0.7rem;
+    padding-top: 0.6rem;
+  }
+
+  #studio > div > div:first-child {
+    margin-bottom: 1.5rem;
+  }
+
+  #studio .space-y-5 > :not(:first-child) {
+    margin-top: 1rem;
+  }
+
+  #inquire > div > .text-center {
+    margin-bottom: 1.5rem;
+  }
+
+  #inquire form > :not(:first-child) {
+    margin-block-start: 0.7rem;
+  }
+
+  .redesigned-footer {
+    padding-top: 2.75rem;
+  }
+
+  .footer-main {
+    gap: 1.25rem;
+    padding-bottom: 2rem;
+  }
+
+  .footer-tagline {
+    margin-top: 0.75rem;
+  }
+
+  .footer-column h2 {
+    margin-bottom: 0.8rem;
+  }
+
+  .footer-column ul {
+    gap: 0.5rem;
+  }
+
+  .footer-address,
+  .footer-office > a {
+    margin-bottom: 0.55rem;
+  }
+
+  .footer-bottom {
+    gap: 0.75rem;
+    padding-top: 1rem;
+  }
+}
+
+@media (min-width: 360px) and (max-width: 639px) {
+  .contact-field-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 420px) {
+  .project-image-wall {
+    grid-auto-rows: clamp(10.5rem, 55vw, 13.5rem);
+  }
+
+  .project-tile-copy p {
+    display: none;
+  }
+}
+
+@media (max-width: 350px) {
+  .site-header .site-header-partnership-mobile svg {
+    display: none;
+  }
 }
 

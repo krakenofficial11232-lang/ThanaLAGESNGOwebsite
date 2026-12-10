@@ -126,7 +126,7 @@ export const InteractiveShowcase: React.FC<InteractiveShowcaseProps> = ({
 
         {/* Minimal Category Tabs (Zero-pill button controls with active states) */}
         <div
-          className="flex items-center gap-1.5 overflow-x-auto pb-3 mb-8 scrollbar-none"
+          className="project-gallery-filters flex items-center gap-1.5 overflow-x-auto pb-3 mb-8 scrollbar-none"
           role="group"
           aria-label="Filter garden photos"
         >

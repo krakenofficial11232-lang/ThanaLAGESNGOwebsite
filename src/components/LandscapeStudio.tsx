@@ -141,7 +141,7 @@ export const LandscapeStudio: React.FC<LandscapeStudioProps> = ({
       className="border-t border-[var(--site-line)] bg-[var(--site-paper)] py-16 sm:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="mb-10 grid gap-6 lg:grid-cols-[1fr_auto] lg:items-end">
+        <div className="mb-6 grid gap-6 sm:mb-10 lg:grid-cols-[1fr_auto] lg:items-end">
           <div className="max-w-3xl">
             <div className="mb-3 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-[var(--site-green-light)]">
               <span className="h-px w-7 bg-[var(--site-terracotta)]" />
@@ -191,7 +191,7 @@ export const LandscapeStudio: React.FC<LandscapeStudioProps> = ({
         )}
 
         <div className="grid overflow-hidden rounded-3xl border border-[var(--site-line)] bg-white shadow-[0_24px_70px_rgba(31,58,44,0.08)] lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
-          <div className="p-5 sm:p-8 lg:p-10">
+          <div className="p-4 sm:p-8 lg:p-10">
             <div className="mb-8">
               <div className="mb-3 flex items-center justify-between text-xs font-bold uppercase tracking-wider text-[var(--site-muted)]">
                 <div className="flex items-center gap-1.5">
@@ -225,7 +225,7 @@ export const LandscapeStudio: React.FC<LandscapeStudioProps> = ({
             </div>
 
             {step === 1 && (
-              <div className="space-y-7">
+              <div className="space-y-5 sm:space-y-7">
                 <div>
                   <h3 className="font-serif text-2xl font-semibold text-[var(--site-ink)]">
                     What are we transforming?
@@ -233,14 +233,14 @@ export const LandscapeStudio: React.FC<LandscapeStudioProps> = ({
                   <p className="mt-1 text-sm text-[var(--site-muted)]">
                     Choose the space that feels closest to yours.
                   </p>
-                  <div className="mt-5 grid gap-3 sm:grid-cols-2">
+                  <div className="mt-3 grid grid-cols-2 gap-2 sm:mt-5 sm:gap-3">
                     {spaceOptions.map((option) => (
                       <button
                         key={option.id}
                         type="button"
                         aria-pressed={choices.space === option.id}
                         onClick={() => updateChoices({ space: option.id })}
-                        className={`rounded-2xl border p-4 text-left transition hover:-translate-y-0.5 ${
+                        className={`rounded-2xl border p-3 text-left transition hover:-translate-y-0.5 sm:p-4 ${
                           choices.space === option.id
                             ? 'border-[var(--site-green)] bg-[var(--site-sage)] ring-1 ring-[var(--site-green)]'
                             : 'border-[var(--site-line)] bg-white hover:border-[var(--site-green-light)]'
@@ -255,7 +255,7 @@ export const LandscapeStudio: React.FC<LandscapeStudioProps> = ({
                   </div>
                 </div>
 
-                <div className="rounded-2xl bg-[var(--site-cream)] p-5">
+                <div className="rounded-2xl bg-[var(--site-cream)] p-4 sm:p-5">
                   <div className="mb-4 flex items-center justify-between gap-3">
                     <label htmlFor="garden-area" className="text-sm font-bold text-[var(--site-ink)]">
                       Approximate area
@@ -283,7 +283,7 @@ export const LandscapeStudio: React.FC<LandscapeStudioProps> = ({
             )}
 
             {step === 2 && (
-              <div className="space-y-7">
+              <div className="space-y-5 sm:space-y-7">
                 <div>
                   <h3 className="font-serif text-2xl font-semibold text-[var(--site-ink)]">
                     Set the mood.
@@ -291,14 +291,14 @@ export const LandscapeStudio: React.FC<LandscapeStudioProps> = ({
                   <p className="mt-1 text-sm text-[var(--site-muted)]">
                     Pick a direction; we can refine it together.
                   </p>
-                  <div className="mt-5 grid gap-3 sm:grid-cols-2">
+                  <div className="mt-3 grid grid-cols-2 gap-2 sm:mt-5 sm:gap-3">
                     {styleOptions.map((option) => (
                       <button
                         key={option.id}
                         type="button"
                         aria-pressed={choices.style === option.id}
                         onClick={() => updateChoices({ style: option.id })}
-                        className={`rounded-2xl border p-4 text-left transition hover:-translate-y-0.5 ${
+                        className={`rounded-2xl border p-3 text-left transition hover:-translate-y-0.5 sm:p-4 ${
                           choices.style === option.id
                             ? 'border-[var(--site-green)] bg-[var(--site-sage)] ring-1 ring-[var(--site-green)]'
                             : 'border-[var(--site-line)] bg-white hover:border-[var(--site-green-light)]'
@@ -343,7 +343,7 @@ export const LandscapeStudio: React.FC<LandscapeStudioProps> = ({
             )}
 
             {step === 3 && (
-              <div className="space-y-7">
+              <div className="space-y-5 sm:space-y-7">
                 <div>
                   <h3 className="font-serif text-2xl font-semibold text-[var(--site-ink)]">
                     Where should we plan for?
