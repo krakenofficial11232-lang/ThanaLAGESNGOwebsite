@@ -346,7 +346,7 @@ a:focus-visible {
   }
 
   .site-header .site-header-brand-lockup > div > img {
-    height: 2.375rem;
+    height: 2rem;
   }
 
   .site-header-brand-lockup {
@@ -358,13 +358,13 @@ a:focus-visible {
   }
 
   .site-header-ages-logo-wrap {
-    width: 3.5rem;
-    height: 1.8rem;
+    width: 3rem;
+    height: 1.7rem;
     padding: 0.15rem 0.25rem;
   }
 
   .site-header .site-header-partnership-mobile span {
-    display: none;
+    display: inline;
   }
 
   .site-header .site-header-mobile-actions {
