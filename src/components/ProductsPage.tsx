@@ -85,7 +85,6 @@ function loadRazorpayCheckout(): Promise<void> {
 
 export const ProductsPage: React.FC = () => {
   const [activeCategory, setActiveCategory] = useState<StoreCategory>('all');
-  const [isCategoryMotionPaused, setIsCategoryMotionPaused] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const [cart, setCart] = useState<CartLine[]>([]);
   const [activeDialog, setActiveDialog] = useState<'cart' | 'checkout' | null>(null);
@@ -446,23 +445,12 @@ export const ProductsPage: React.FC = () => {
               <p className="products-eyebrow">Shop by category</p>
               <h2 id="products-category-title">What are you looking for?</h2>
             </div>
-            <div className="products-category-heading-actions">
-              <p>Choose a category to see the sample items we currently list.</p>
-              <button
-                type="button"
-                className="products-category-motion-toggle"
-                aria-controls="products-category-track"
-                aria-pressed={isCategoryMotionPaused}
-                onClick={() => setIsCategoryMotionPaused((paused) => !paused)}
-              >
-                {isCategoryMotionPaused ? 'Resume movement' : 'Pause movement'}
-              </button>
-            </div>
+            <p>Choose a category to see the sample items we currently list.</p>
           </div>
           <div className="products-category-marquee">
             <div
               id="products-category-track"
-              className={`products-category-track${isCategoryMotionPaused ? ' is-paused' : ''}`}
+              className="products-category-track"
             >
               <div className="products-category-group">
                 {productCategories.map((category) => renderCategoryCard(category))}
