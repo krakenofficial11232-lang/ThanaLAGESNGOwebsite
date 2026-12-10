@@ -48,6 +48,7 @@ const categoryDescriptions = {
   pots: 'Planters for patios, balconies and garden corners.',
   grass: 'Lawn grasses for different kinds of outdoor spaces.',
 };
+const productCategories = storeCategories.filter((category) => category.id !== 'all');
 
 const referencePrice = (pricePaise: number) =>
   new Intl.NumberFormat('en-IN', {
@@ -84,6 +85,7 @@ function loadRazorpayCheckout(): Promise<void> {
 
 export const ProductsPage: React.FC = () => {
   const [activeCategory, setActiveCategory] = useState<StoreCategory>('all');
+  const [isCategoryMotionPaused, setIsCategoryMotionPaused] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const [cart, setCart] = useState<CartLine[]>([]);
   const [activeDialog, setActiveDialog] = useState<'cart' | 'checkout' | null>(null);
@@ -321,12 +323,49 @@ export const ProductsPage: React.FC = () => {
     document.getElementById('products-list')?.scrollIntoView({ behavior: 'smooth' });
   };
 
+  const renderCategoryCard = (
+    category: (typeof storeCategories)[number],
+    isDuplicate = false
+  ) => {
+    const categoryProducts = storeProducts.filter(
+      (product) => product.categoryId === category.id
+    );
+    const firstProduct = categoryProducts[0];
+    if (!firstProduct) return null;
+    const Icon = categoryIcons[firstProduct.categoryId];
+
+    return (
+      <button
+        className="products-category-card"
+        key={category.id}
+        type="button"
+        tabIndex={isDuplicate ? -1 : undefined}
+        onClick={() => selectCategory(category.id)}
+      >
+        <span className="products-category-image">
+          <img src={firstProduct.image} alt="" loading="lazy" />
+          <span>
+            <Icon className="h-5 w-5" aria-hidden="true" />
+          </span>
+        </span>
+        <span className="products-category-copy">
+          <strong>{category.label}</strong>
+          <span>{categoryDescriptions[firstProduct.categoryId]}</span>
+          <span className="products-category-count">
+            {categoryProducts.length} sample items
+            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          </span>
+        </span>
+      </button>
+    );
+  };
+
   const renderProductCard = (product: StoreProduct) => {
     const Icon = categoryIcons[product.categoryId];
     return (
       <article className="product-card" key={product.id}>
         <div className="product-card-image">
-          <img src={product.image} alt="" loading="lazy" />
+          <img src={product.image} alt={product.imageAlt} loading="lazy" />
           <span className="product-card-icon">
             <Icon className="h-5 w-5" aria-hidden="true" />
           </span>
@@ -407,43 +446,31 @@ export const ProductsPage: React.FC = () => {
               <p className="products-eyebrow">Shop by category</p>
               <h2 id="products-category-title">What are you looking for?</h2>
             </div>
-            <p>Choose a category to see the sample items we currently list.</p>
+            <div className="products-category-heading-actions">
+              <p>Choose a category to see the sample items we currently list.</p>
+              <button
+                type="button"
+                className="products-category-motion-toggle"
+                aria-controls="products-category-track"
+                aria-pressed={isCategoryMotionPaused}
+                onClick={() => setIsCategoryMotionPaused((paused) => !paused)}
+              >
+                {isCategoryMotionPaused ? 'Resume movement' : 'Pause movement'}
+              </button>
+            </div>
           </div>
-          <div className="products-category-grid">
-            {storeCategories
-              .filter((category) => category.id !== 'all')
-              .map((category) => {
-                const categoryProducts = storeProducts.filter(
-                  (product) => product.categoryId === category.id
-                );
-                const firstProduct = categoryProducts[0];
-                if (!firstProduct) return null;
-                const Icon = categoryIcons[firstProduct.categoryId];
-
-                return (
-                  <button
-                    className="products-category-card"
-                    key={category.id}
-                    type="button"
-                    onClick={() => selectCategory(category.id)}
-                  >
-                    <span className="products-category-image">
-                      <img src={firstProduct.image} alt="" loading="lazy" />
-                      <span>
-                        <Icon className="h-5 w-5" aria-hidden="true" />
-                      </span>
-                    </span>
-                    <span className="products-category-copy">
-                      <strong>{category.label}</strong>
-                      <span>{categoryDescriptions[firstProduct.categoryId]}</span>
-                      <span className="products-category-count">
-                        {categoryProducts.length} sample items
-                        <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-                      </span>
-                    </span>
-                  </button>
-                );
-              })}
+          <div className="products-category-marquee">
+            <div
+              id="products-category-track"
+              className={`products-category-track${isCategoryMotionPaused ? ' is-paused' : ''}`}
+            >
+              <div className="products-category-group">
+                {productCategories.map((category) => renderCategoryCard(category))}
+              </div>
+              <div className="products-category-group" aria-hidden="true">
+                {productCategories.map((category) => renderCategoryCard(category, true))}
+              </div>
+            </div>
           </div>
         </section>
 
@@ -542,6 +569,7 @@ export const ProductsPage: React.FC = () => {
       <footer className="products-footer">
         <span>© {new Date().getFullYear()} Thanal Landscapes · In collaboration with AGES</span>
         <a href="/">Visit the consortium home</a>
+        <a href="/credits.html">Photographs via Wikimedia Commons</a>
       </footer>
 
       {activeDialog && (

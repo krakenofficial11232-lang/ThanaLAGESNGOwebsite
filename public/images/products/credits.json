@@ -1,0 +1,88 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f103126056-960.jpg",
+   "files": [
+    "photo-f103126056-500.jpg",
+    "photo-f103126056-960.jpg"
+   ],
+   "id": "f103126056",
+   "alt": "Adenium in terracotta pot",
+   "by": "Zenyrgarden",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Adenium_in_terracotta_pot.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f88918998.jpg",
+   "files": [
+    "photo-f88918998-500.jpg",
+    "photo-f88918998-960.jpg",
+    "photo-f88918998.jpg"
+   ],
+   "id": "f88918998",
+   "alt": "Three-green-assorted-plants-in-white-ceramic-pots-776656",
+   "by": "Mailiksr",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Three-green-assorted-plants-in-white-ceramic-pots-776656.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f79353340-500.jpg",
+   "files": [
+    "photo-f79353340-500.jpg"
+   ],
+   "id": "f79353340",
+   "alt": "Potted Pansies",
+   "by": "Keastsl",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Potted_Pansies.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f18468489.jpg",
+   "files": [
+    "photo-f18468489-500.jpg",
+    "photo-f18468489-960.jpg",
+    "photo-f18468489.jpg"
+   ],
+   "id": "f18468489",
+   "alt": "Carpet Grass",
+   "by": "Sugeesh at Malayalam Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Carpet_Grass.JPG",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f53821584-500.jpg",
+   "files": [
+    "photo-f53821584-500.jpg"
+   ],
+   "id": "f53821584",
+   "alt": "Zoysia japonica 'Compadre' kz1",
+   "by": "Krzysztof Ziarnek, Kenraiz",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Zoysia_japonica_%27Compadre%27_kz1.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f179534996-500.jpg",
+   "files": [
+    "photo-f179534996-500.jpg"
+   ],
+   "id": "f179534996",
+   "alt": "Bermuda grass (Cynodon dactylon)",
+   "by": "Dhraxze",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bermuda_grass_(Cynodon_dactylon).jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}

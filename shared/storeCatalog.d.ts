@@ -13,6 +13,7 @@ export interface StoreProduct {
   categoryLabel: string;
   description: string;
   image: string;
+  imageAlt: string;
   unitLabel: string;
   pricePaise: number;
   referenceOnly: boolean;
