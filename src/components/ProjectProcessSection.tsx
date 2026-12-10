@@ -69,9 +69,7 @@ export const ProjectProcessSection: React.FC = () => {
                   onClick={() => setActiveStep(step.number)}
                   className="w-full text-left cursor-pointer"
                 >
-                  <span className="font-mono text-[11px] font-semibold text-[#b66a49]">
-                    {step.number}
-                  </span>
+                  <span className="process-step-number">{step.number}</span>
                   <h3>{step.title}</h3>
                   <p>{step.description}</p>
                 </button>
