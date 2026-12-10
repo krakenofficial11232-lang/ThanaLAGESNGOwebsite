@@ -1,6 +1,6 @@
-# AGES and Thanal Consortium — Website
+# Thanal and AGES Consortium — Website
 
-A responsive website for the **AGES and Thanal Consortium**, with a clear
+A responsive website for the **Thanal and AGES Consortium**, with a clear
 description of each team's role and an editorial, nature-inspired visual
 system.
 
