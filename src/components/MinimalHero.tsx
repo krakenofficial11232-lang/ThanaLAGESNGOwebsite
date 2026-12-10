@@ -87,9 +87,9 @@ export const MinimalHero: React.FC<MinimalHeroProps> = ({
         <div className="hero-stage-bottom">
           <div>
             <p className="hero-stage-description">
-              We’re Thanal Landscapes and AGES Consortium. Together, we plan and
-              deliver gardens, outdoor spaces and agricultural projects shaped by
-              Kerala’s weather, land and everyday life.
+              Thanal Landscapes and the AGES Consortium plan and deliver gardens,
+              outdoor spaces and agricultural projects shaped by Kerala’s weather,
+              land and everyday life.
             </p>
             <div className="mt-5 flex flex-wrap gap-3">
               <button

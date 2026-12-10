@@ -3,12 +3,14 @@ import { ArrowUp, Mail, MapPin, Phone } from 'lucide-react';
 import { BrandLogo } from './BrandLogo';
 
 const disciplines = [
-  'Garden planning & annual care',
-  'Agriculture land development',
-  'Farm tourism & resort ambiance',
-  'Vertical gardens & hydroponics',
-  'Precision farming & polyhouses',
-  'Farm & agricultural consultancy',
+  'Garden planning & annual maintenance',
+  'Agricultural land development',
+  'Modern agricultural technology & precision farming',
+  'Farm tourism',
+  'Resort & hotel landscape enhancement',
+  'Vertical gardens & hydroponic systems',
+  'Polyhouse cultivation',
+  'Farm & agricultural project consultancy',
 ];
 
 const exploreLinks = [

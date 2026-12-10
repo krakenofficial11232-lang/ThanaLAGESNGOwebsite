@@ -158,7 +158,7 @@ const services: Array<{
   },
   {
     index: '07',
-    title: 'Agriculture land development',
+    title: 'Agricultural land development',
     icon: Tractor,
     tag: 'Productive land preparation',
     description:
@@ -172,12 +172,12 @@ const services: Array<{
     preset: {
       space: 'commercial',
       features: ['irrigation', 'pathway'],
-      label: 'Agriculture land development',
+      label: 'Agricultural land development',
     },
   },
   {
     index: '08',
-    title: 'Modern usage of agriculture technology in farm',
+    title: 'Modern agricultural technology for farms',
     icon: Cpu,
     tag: 'Smart farm operations',
     description:
@@ -191,7 +191,7 @@ const services: Array<{
     preset: {
       space: 'commercial',
       features: ['irrigation'],
-      label: 'Modern usage of agriculture technology in farm',
+      label: 'Modern agricultural technology for farms',
     },
   },
   {
@@ -215,7 +215,7 @@ const services: Array<{
   },
   {
     index: '10',
-    title: 'Resort and hotel ambiance enhancement',
+    title: 'Resort & hotel landscape enhancement',
     icon: Building2,
     tag: 'Hospitality landscapes',
     description:
@@ -229,12 +229,12 @@ const services: Array<{
     preset: {
       space: 'commercial',
       features: ['lawn', 'water', 'lighting', 'seating'],
-      label: 'Resort and hotel ambiance enhancement',
+      label: 'Resort & hotel landscape enhancement',
     },
   },
   {
     index: '11',
-    title: 'Annual maintenance of garden',
+    title: 'Annual garden maintenance',
     icon: CalendarCheck,
     tag: 'Year-round care contracts',
     description:
@@ -248,12 +248,12 @@ const services: Array<{
     preset: {
       space: 'home-garden',
       features: ['lawn', 'irrigation'],
-      label: 'Annual maintenance of garden',
+      label: 'Annual garden maintenance',
     },
   },
   {
     index: '12',
-    title: 'Vertical garden',
+    title: 'Vertical gardens',
     icon: Flower2,
     tag: 'Living green walls',
     description:
@@ -267,12 +267,12 @@ const services: Array<{
     preset: {
       space: 'terrace',
       features: ['irrigation', 'lighting'],
-      label: 'Vertical garden',
+      label: 'Vertical gardens',
     },
   },
   {
     index: '13',
-    title: 'Hydroponic setting',
+    title: 'Hydroponic systems',
     icon: FlaskConical,
     tag: 'Soilless clean growing',
     description:
@@ -286,7 +286,7 @@ const services: Array<{
     preset: {
       space: 'terrace',
       features: ['irrigation'],
-      label: 'Hydroponic setting',
+      label: 'Hydroponic systems',
     },
   },
   {
@@ -329,7 +329,7 @@ const services: Array<{
   },
   {
     index: '16',
-    title: 'Consultant for agriculture farms',
+    title: 'Farm consultancy',
     icon: ClipboardList,
     tag: 'Advisory for farm owners',
     description:
@@ -343,12 +343,12 @@ const services: Array<{
     preset: {
       space: 'commercial',
       features: ['irrigation'],
-      label: 'Consultant for agriculture farms',
+      label: 'Farm consultancy',
     },
   },
   {
     index: '17',
-    title: 'Consultant for agriculture related projects',
+    title: 'Agricultural project consultancy',
     icon: Briefcase,
     tag: 'Project feasibility & planning',
     description:
@@ -362,7 +362,7 @@ const services: Array<{
     preset: {
       space: 'commercial',
       features: ['pathway', 'irrigation'],
-      label: 'Consultant for agriculture related projects',
+      label: 'Agricultural project consultancy',
     },
   },
 ];
@@ -399,7 +399,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
               <span>Homes, farms &amp; shared spaces</span>
             </p>
             <h2 id="services-heading">
-              From first idea to work on site
+              From the first idea to work on site
             </h2>
           </div>
           <p>
