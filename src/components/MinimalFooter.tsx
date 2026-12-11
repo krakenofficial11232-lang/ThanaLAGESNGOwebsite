@@ -86,22 +86,26 @@ export const MinimalFooter: React.FC = () => {
           <div className="footer-column footer-office">
             <h2>Office addresses</h2>
             <div className="footer-address">
-              <MapPin className="h-4 w-4" aria-hidden="true" />
-              <p>
-                <span className="font-semibold">Thanal Landscapes</span>
-                <br />
-                Anra 22, Kaimanam P.O.
-                <br />
-                Thiruvananthapuram, Kerala – 695040
-                <br />
-                <br />
-                <MapPin className="mr-1 inline-block h-4 w-4 align-text-bottom" aria-hidden="true" />
-                <span className="font-semibold">AGES Consortium</span>
-                <br />
-                A.14, Sanir Nivas, Pandit Colony
-                <br />
-                Kowdiar, Thiruvananthapuram, Kerala – 695003
-              </p>
+              <div className="footer-address-entry">
+                <MapPin className="h-4 w-4" aria-hidden="true" />
+                <p>
+                  <span className="font-semibold">Thanal Landscapes</span>
+                  <br />
+                  Anra 22, Kaimanam P.O.
+                  <br />
+                  Thiruvananthapuram, Kerala – 695040
+                </p>
+              </div>
+              <div className="footer-address-entry">
+                <MapPin className="h-4 w-4" aria-hidden="true" />
+                <p>
+                  <span className="font-semibold">AGES Consortium</span>
+                  <br />
+                  A.14, Sanir Nivas, Pandit Colony
+                  <br />
+                  Kowdiar, Thiruvananthapuram, Kerala – 695003
+                </p>
+              </div>
             </div>
             <a href="tel:+919895397559">
               <Phone className="h-4 w-4" aria-hidden="true" />
