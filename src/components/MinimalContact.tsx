@@ -257,14 +257,19 @@ export const MinimalContact: React.FC<MinimalContactProps> = ({ initialNotes = '
               </div>
 
               <div className="office-address flex items-start gap-3 border-t pt-5 text-xs">
-                <MapPin className="office-contact-icon mt-0.5 h-4 w-4 shrink-0" />
+                <MapPin className="office-contact-icon mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
                 <div>
                   <div className="font-semibold">Thanal Landscapes</div>
                   <div className="mt-1">Anra 22, Kaimanam P.O.</div>
                   <div>Thiruvananthapuram, Kerala – 695040</div>
-                  <div className="mt-3 font-semibold">AGES Consortium</div>
-                  <div className="mt-1">A.14, Sanir Nivas, Pandit Colony</div>
-                  <div>Kowdiar, Thiruvananthapuram, Kerala – 695003</div>
+                  <div className="mt-3 flex items-start gap-1.5">
+                    <MapPin className="office-contact-icon mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
+                    <div>
+                      <div className="font-semibold">AGES Consortium</div>
+                      <div className="mt-1">A.14, Sanir Nivas, Pandit Colony</div>
+                      <div>Kowdiar, Thiruvananthapuram, Kerala – 695003</div>
+                    </div>
+                  </div>
                   <div className="office-contact-detail mt-2 text-[10px]">Contact us to discuss your location.</div>
                 </div>
               </div>

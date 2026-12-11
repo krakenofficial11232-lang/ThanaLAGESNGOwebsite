@@ -95,6 +95,7 @@ export const MinimalFooter: React.FC = () => {
                 Thiruvananthapuram, Kerala – 695040
                 <br />
                 <br />
+                <MapPin className="mr-1 inline-block h-4 w-4 align-text-bottom" aria-hidden="true" />
                 <span className="font-semibold">AGES Consortium</span>
                 <br />
                 A.14, Sanir Nivas, Pandit Colony
