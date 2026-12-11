@@ -62,11 +62,10 @@ export const Navbar: React.FC<NavbarProps> = ({
         <div className="flex items-center gap-2 shrink-0">
 
           <a
-            href="tel:+919446394165"
+            href="tel:+919895397559"
             className="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-emerald-800 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-300 dark:border-emerald-800 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-colors rounded-lg whitespace-nowrap shadow-xs"
-            title="Call +91 9446394165"
           >
-            <span>+91 9446394165</span>
+            <span>Call: +91 98953 97559</span>
           </a>
 
           {/* Upload Photos & Logo */}
@@ -141,10 +140,10 @@ export const Navbar: React.FC<NavbarProps> = ({
           <div className="pt-3 border-t border-stone-100 dark:border-stone-800 flex flex-col gap-2">
 
             <a
-              href="tel:+919446394165"
+              href="tel:+919895397559"
               className="w-full flex items-center justify-center gap-2 py-2 text-xs font-semibold text-emerald-800 bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-300 dark:border-emerald-800 rounded-lg"
             >
-              <span>Call: +91 9446394165</span>
+              <span>Call: +91 98953 97559</span>
             </a>
 
             <button

@@ -84,20 +84,20 @@ export const MinimalFooter: React.FC = () => {
           </div>
 
           <div className="footer-column footer-office">
-            <h2>Registered Office</h2>
+            <h2>AGES Consortium Office</h2>
             <div className="footer-address">
               <MapPin className="h-4 w-4" aria-hidden="true" />
               <p>
-                Thanal Landscapes
+                AGES Consortium
                 <br />
-                Anra 22, Kaimanam P.O.
+                A.14, Sanir Nivas, Pandit Colony
                 <br />
-                Thiruvananthapuram, Kerala – 695040
+                Kowdiar, Thiruvananthapuram, Kerala – 695003
               </p>
             </div>
-            <a href="tel:+919446394165">
+            <a href="tel:+919895397559">
               <Phone className="h-4 w-4" aria-hidden="true" />
-              +91 9446394165
+              Call AGES: +91 98953 97559
             </a>
             <a href="mailto:thanaltvm@gmail.com">
               <Mail className="h-4 w-4" aria-hidden="true" />
