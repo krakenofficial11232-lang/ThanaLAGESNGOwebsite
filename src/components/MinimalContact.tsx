@@ -125,7 +125,7 @@ export const MinimalContact: React.FC<MinimalContactProps> = ({ initialNotes = '
   const whatsappMessage = notes.trim()
     ? `Hello, I found the Thanal and AGES Consortium website.\n\n${notes.trim()}`
     : 'Hello, I found the Thanal and AGES Consortium website and would like to discuss a project.';
-  const whatsappUrl = `https://wa.me/919895397559?text=${encodeURIComponent(whatsappMessage)}`;
+  const whatsappUrl = `https://wa.me/919446394165?text=${encodeURIComponent(whatsappMessage)}`;
 
   const formattedEnquiry = [
     'Hello, I found the Thanal and AGES Consortium website.',
@@ -138,7 +138,7 @@ export const MinimalContact: React.FC<MinimalContactProps> = ({ initialNotes = '
     `Notes: ${notes || 'I would like to talk about a landscape or agriculture project.'}`,
   ].join('\n');
 
-  const submittedWhatsappUrl = `https://wa.me/919895397559?text=${encodeURIComponent(formattedEnquiry)}`;
+  const submittedWhatsappUrl = `https://wa.me/919446394165?text=${encodeURIComponent(formattedEnquiry)}`;
   const submittedMailtoUrl = `mailto:thanaltvm@gmail.com?subject=${encodeURIComponent(
     `Landscape Enquiry - ${name} (${district})`
   )}&body=${encodeURIComponent(formattedEnquiry)}`;
@@ -205,8 +205,8 @@ export const MinimalContact: React.FC<MinimalContactProps> = ({ initialNotes = '
                   <div className="flex items-center gap-3">
                     <MessageCircle className="office-contact-icon h-5 w-5 shrink-0" />
                     <div>
-                      <div className="text-xs font-bold">WhatsApp</div>
-                      <div className="office-contact-detail mt-0.5 text-[11px] font-mono">+91 98953 97559</div>
+                      <div className="text-xs font-bold">WhatsApp Thanal Landscapes</div>
+                      <div className="office-contact-detail mt-0.5 text-[11px] font-mono">+91 94463 94165</div>
                     </div>
                   </div>
                   <ArrowRight className="office-contact-icon h-4 w-4 transition-transform group-hover:translate-x-0.5" />
@@ -219,8 +219,22 @@ export const MinimalContact: React.FC<MinimalContactProps> = ({ initialNotes = '
                   <div className="flex items-center gap-3">
                     <Phone className="office-contact-icon h-5 w-5 shrink-0" />
                     <div>
-                      <div className="text-xs font-bold">Call the office</div>
+                      <div className="text-xs font-bold">Call AGES Consortium office</div>
                       <div className="office-contact-detail mt-0.5 text-[11px] font-mono">+91 98953 97559</div>
+                    </div>
+                  </div>
+                  <ArrowRight className="office-contact-icon h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                </a>
+
+                <a
+                  href="tel:+919446394165"
+                  className="office-contact-link group flex items-center justify-between rounded-xl border p-3 transition-colors sm:p-3.5"
+                >
+                  <div className="flex items-center gap-3">
+                    <Phone className="office-contact-icon h-5 w-5 shrink-0" />
+                    <div>
+                      <div className="text-xs font-bold">Call Thanal Landscapes</div>
+                      <div className="office-contact-detail mt-0.5 text-[11px] font-mono">+91 94463 94165</div>
                     </div>
                   </div>
                   <ArrowRight className="office-contact-icon h-4 w-4 transition-transform group-hover:translate-x-0.5" />
@@ -245,10 +259,12 @@ export const MinimalContact: React.FC<MinimalContactProps> = ({ initialNotes = '
               <div className="office-address flex items-start gap-3 border-t pt-5 text-xs">
                 <MapPin className="office-contact-icon mt-0.5 h-4 w-4 shrink-0" />
                 <div>
-                  <div className="font-semibold">AGES Consortium office</div>
-                  <div className="mt-1">A.14, Sanir Nivas</div>
-                  <div>Pandit Colony, Kowdiar</div>
-                  <div>Thiruvananthapuram, Kerala – 695003</div>
+                  <div className="font-semibold">Thanal Landscapes</div>
+                  <div className="mt-1">Anra 22, Kaimanam P.O.</div>
+                  <div>Thiruvananthapuram, Kerala – 695040</div>
+                  <div className="mt-3 font-semibold">AGES Consortium</div>
+                  <div className="mt-1">A.14, Sanir Nivas, Pandit Colony</div>
+                  <div>Kowdiar, Thiruvananthapuram, Kerala – 695003</div>
                   <div className="office-contact-detail mt-2 text-[10px]">Contact us to discuss your location.</div>
                 </div>
               </div>
@@ -271,7 +287,7 @@ export const MinimalContact: React.FC<MinimalContactProps> = ({ initialNotes = '
                     Your message is ready
                   </h3>
                   <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-400 max-w-md mx-auto">
-                    Send your enquiry directly to <span className="font-mono font-semibold">+91 98953 97559</span> on WhatsApp, open it in email, or copy the details below.
+                    Send your enquiry directly to <span className="font-mono font-semibold">Thanal Landscapes: +91 94463 94165</span> on WhatsApp, open it in email, or copy the details below.
                   </p>
                   <div className="flex flex-wrap items-center justify-center gap-2.5 pt-1">
                     <a
@@ -511,7 +527,8 @@ export const MinimalContact: React.FC<MinimalContactProps> = ({ initialNotes = '
 
                   <div className="inquiry-footnote flex flex-col gap-1 pt-1 text-[11px] sm:flex-row sm:items-center sm:justify-between">
                     <span>We’ll follow up to discuss your site and project needs.</span>
-                    <span>+91 98953 97559</span>
+                    <span>Thanal: +91 94463 94165</span>
+                    <span>AGES: +91 98953 97559</span>
                   </div>
                 </form>
               )}
