@@ -217,7 +217,7 @@ export const MinimalNavbar: React.FC<MinimalNavbarProps> = ({
               href="tel:+919446394165"
               className="text-xs font-semibold text-stone-800 dark:text-stone-200"
             >
-              <span>Call: +91 9446394165</span>
+              <span>Call Thanal: +91 XX XXX XXXXX</span>
             </a>
 
             <a

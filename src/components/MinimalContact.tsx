@@ -206,7 +206,7 @@ export const MinimalContact: React.FC<MinimalContactProps> = ({ initialNotes = '
                     <MessageCircle className="office-contact-icon h-5 w-5 shrink-0" />
                     <div>
                       <div className="text-xs font-bold">WhatsApp Thanal Landscapes</div>
-                      <div className="office-contact-detail mt-0.5 text-[11px] font-mono">+91 94463 94165</div>
+                      <div className="office-contact-detail mt-0.5 text-[11px] font-mono">+91 XX XXX XXXXX</div>
                     </div>
                   </div>
                   <ArrowRight className="office-contact-icon h-4 w-4 transition-transform group-hover:translate-x-0.5" />
@@ -220,7 +220,7 @@ export const MinimalContact: React.FC<MinimalContactProps> = ({ initialNotes = '
                     <Phone className="office-contact-icon h-5 w-5 shrink-0" />
                     <div>
                       <div className="text-xs font-bold">Call AGES Consortium office</div>
-                      <div className="office-contact-detail mt-0.5 text-[11px] font-mono">+91 98953 97559</div>
+                      <div className="office-contact-detail mt-0.5 text-[11px] font-mono">+91 XX XXX XXXXX</div>
                     </div>
                   </div>
                   <ArrowRight className="office-contact-icon h-4 w-4 transition-transform group-hover:translate-x-0.5" />
@@ -234,7 +234,7 @@ export const MinimalContact: React.FC<MinimalContactProps> = ({ initialNotes = '
                     <Phone className="office-contact-icon h-5 w-5 shrink-0" />
                     <div>
                       <div className="text-xs font-bold">Call Thanal Landscapes</div>
-                      <div className="office-contact-detail mt-0.5 text-[11px] font-mono">+91 94463 94165</div>
+                      <div className="office-contact-detail mt-0.5 text-[11px] font-mono">+91 XX XXX XXXXX</div>
                     </div>
                   </div>
                   <ArrowRight className="office-contact-icon h-4 w-4 transition-transform group-hover:translate-x-0.5" />
@@ -294,7 +294,7 @@ export const MinimalContact: React.FC<MinimalContactProps> = ({ initialNotes = '
                     Your message is ready
                   </h3>
                   <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-400 max-w-md mx-auto">
-                    Send your enquiry directly to <span className="font-mono font-semibold">Thanal Landscapes: +91 94463 94165</span> on WhatsApp, open it in email, or copy the details below.
+                    Send your enquiry directly to <span className="font-mono font-semibold">Thanal Landscapes: +91 XX XXX XXXXX</span> on WhatsApp, open it in email, or copy the details below.
                   </p>
                   <div className="flex flex-wrap items-center justify-center gap-2.5 pt-1">
                     <a
@@ -534,8 +534,8 @@ export const MinimalContact: React.FC<MinimalContactProps> = ({ initialNotes = '
 
                   <div className="inquiry-footnote flex flex-col gap-1 pt-1 text-[11px] sm:flex-row sm:items-center sm:justify-between">
                     <span>We’ll follow up to discuss your site and project needs.</span>
-                    <span>Thanal: +91 94463 94165</span>
-                    <span>AGES: +91 98953 97559</span>
+                    <span>Thanal: +91 XX XXX XXXXX</span>
+                    <span>AGES: +91 XX XXX XXXXX</span>
                   </div>
                 </form>
               )}

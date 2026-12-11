@@ -65,7 +65,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             href="tel:+919446394165"
             className="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-emerald-800 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-300 dark:border-emerald-800 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 transition-colors rounded-lg whitespace-nowrap shadow-xs"
           >
-            <span>Call Thanal: +91 94463 94165</span>
+            <span>Call Thanal: +91 XX XXX XXXXX</span>
           </a>
 
           {/* Upload Photos & Logo */}
@@ -143,7 +143,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               href="tel:+919446394165"
               className="w-full flex items-center justify-center gap-2 py-2 text-xs font-semibold text-emerald-800 bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-300 dark:border-emerald-800 rounded-lg"
             >
-              <span>Call Thanal: +91 94463 94165</span>
+              <span>Call Thanal: +91 XX XXX XXXXX</span>
             </a>
 
             <button

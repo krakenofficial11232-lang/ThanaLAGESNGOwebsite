@@ -88,7 +88,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ initialNotes = '
                 <div>
                   <div className="font-semibold text-forest-950 dark:text-stone-100">Consultation &amp; Site Surveys</div>
                   <div className="text-stone-500 mt-0.5 font-mono">
-                    <a href="tel:+919446394165" className="hover:text-emerald-700 transition-colors">+91 9446394165</a>
+                    <a href="tel:+919446394165" className="hover:text-emerald-700 transition-colors">Call Thanal: +91 XX XXX XXXXX</a>
                   </div>
                 </div>
               </div>
@@ -186,7 +186,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ initialNotes = '
                     <input
                       type="tel"
                       required
-                      placeholder="+91 94463 94165"
+                      placeholder="+91 XX XXX XXXXX"
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
                       className="w-full px-3.5 py-2.5 bg-stone-50 dark:bg-stone-800/80 border border-stone-200 dark:border-stone-700 rounded-xl focus:outline-none focus:ring-1 focus:ring-forest-800 text-stone-900 dark:text-white font-mono"

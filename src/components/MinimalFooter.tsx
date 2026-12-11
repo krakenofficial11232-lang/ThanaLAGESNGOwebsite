@@ -109,11 +109,11 @@ export const MinimalFooter: React.FC = () => {
             </div>
             <a href="tel:+919895397559">
               <Phone className="h-4 w-4" aria-hidden="true" />
-              Call AGES: +91 98953 97559
+              Call AGES: +91 XX XXX XXXXX
             </a>
             <a href="tel:+919446394165">
               <Phone className="h-4 w-4" aria-hidden="true" />
-              Call Thanal Landscapes: +91 94463 94165
+              Call Thanal Landscapes: +91 XX XXX XXXXX
             </a>
             <a href="mailto:thanaltvm@gmail.com">
               <Mail className="h-4 w-4" aria-hidden="true" />
