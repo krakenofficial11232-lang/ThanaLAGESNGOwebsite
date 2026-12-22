@@ -1,5 +1,6 @@
 import dotenv from 'dotenv';
 import { GoogleGenAI, ThinkingLevel } from '@google/genai';
+import { metric } from '@vercel/functions';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -19,6 +20,7 @@ function getProviderConfig() {
           headers: {
             'User-Agent': 'aistudio-build',
           },
+          timeout: 12_000,
         },
       })
     : null;
@@ -79,8 +81,10 @@ function isProviderUnavailable(error, keys) {
     error &&
       typeof error === 'object' &&
       ('status' in error
-        ? error.status === 503
-        : /(?:503|UNAVAILABLE|high demand|overloaded)/i.test(safeProviderError(error, keys)))
+        ? error.status === 503 || error.status === 504
+        : /(?:503|504|UNAVAILABLE|GATEWAY_TIMEOUT|high demand|overloaded)/i.test(
+            safeProviderError(error, keys)
+          ))
   );
 }
 
@@ -104,57 +108,73 @@ function normalizeGeminiContents(messages) {
 
 async function generateWithRetry(contents, { groqApiKey, ai }) {
   const keys = [groqApiKey, process.env.GEMINI_API_KEY];
-  for (let attempt = 0; ; attempt += 1) {
-    try {
-      if (groqApiKey) {
-        const response = await fetch('https://api.groq.com/openai/v1/chat/completions', {
-          method: 'POST',
-          headers: {
-            Authorization: `Bearer ${groqApiKey}`,
-            'Content-Type': 'application/json',
-          },
-          body: JSON.stringify({
-            model: 'qwen/qwen3.8-27b',
-            messages: [
-              {
-                role: 'system',
-                content: agricultureSystemInstruction,
-              },
-              ...contents.map((message) => ({
-                role: message.role === 'model' ? 'assistant' : 'user',
-                content: message.parts.map((part) => part.text).join('\n'),
-              })),
-            ],
-            max_tokens: 512,
-            temperature: 0.7,
-          }),
-          signal: AbortSignal.timeout(25_000),
-        });
-        const result = await response.json();
-        if (!response.ok) {
-          const error = new Error(
-            typeof result.error?.message === 'string'
-              ? result.error.message
-              : 'Groq returned an error.'
-          );
-          error.status = response.status;
-          throw error;
-        }
-        return { text: result.choices?.[0]?.message?.content };
-      }
+  const provider = groqApiKey ? 'groq' : 'gemini';
+  const model = groqApiKey ? 'qwen/qwen3.8-27b' : 'gemini-3.1-flash-lite';
+  const startedAt = performance.now();
+  let outcome = 'error';
 
-      return await ai.models.generateContent({
-        model: 'gemini-4-hydrogen',
-        contents,
-        config: {
-          thinkingConfig: { thinkingLevel: ThinkingLevel.LOW },
-          systemInstruction: agricultureSystemInstruction,
-        },
-      });
-    } catch (error) {
-      if (attempt > 0 || !isProviderUnavailable(error, keys)) throw error;
-      await new Promise((resolve) => setTimeout(resolve, 800));
+  try {
+    for (let attempt = 0; ; attempt += 1) {
+      try {
+        if (groqApiKey) {
+          const response = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+            method: 'POST',
+            headers: {
+              Authorization: `Bearer ${groqApiKey}`,
+              'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+              model,
+              messages: [
+                {
+                  role: 'system',
+                  content: agricultureSystemInstruction,
+                },
+                ...contents.map((message) => ({
+                  role: message.role === 'model' ? 'assistant' : 'user',
+                  content: message.parts.map((part) => part.text).join('\n'),
+                })),
+              ],
+              max_tokens: 512,
+              temperature: 0.7,
+            }),
+            signal: AbortSignal.timeout(25_000),
+          });
+          const result = await response.json();
+          if (!response.ok) {
+            const error = new Error(
+              typeof result.error?.message === 'string'
+                ? result.error.message
+                : 'Groq returned an error.'
+            );
+            error.status = response.status;
+            throw error;
+          }
+          outcome = 'success';
+          return { text: result.choices?.[0]?.message?.content };
+        }
+
+        const result = await ai.models.generateContent({
+          model,
+          contents,
+          config: {
+            thinkingConfig: { thinkingLevel: ThinkingLevel.LOW },
+            systemInstruction: agricultureSystemInstruction,
+          },
+        });
+        outcome = 'success';
+        return result;
+      } catch (error) {
+        if (attempt > 0 || !isProviderUnavailable(error, keys)) throw error;
+        await new Promise((resolve) => setTimeout(resolve, 800));
+      }
     }
+  } finally {
+    metric('garden_assistant.requests', 1, { provider, model, outcome });
+    metric('garden_assistant.duration_ms', performance.now() - startedAt, {
+      provider,
+      model,
+    });
   }
 }
 
@@ -169,6 +189,10 @@ export async function answerGardenAssistant(messages) {
   const keys = [groqApiKey, geminiApiKey];
 
   if (!ai && !groqApiKey) {
+    metric('garden_assistant.requests', 1, {
+      provider: 'none',
+      outcome: 'configuration_error',
+    });
     return {
       status: 500,
       body: {

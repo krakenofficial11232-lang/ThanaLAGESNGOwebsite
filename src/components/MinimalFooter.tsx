@@ -20,7 +20,6 @@ const exploreLinks = [
   { href: '#philosophy', label: 'Our approach' },
   { href: '#how-we-work', label: 'How we work' },
   { href: '#studio', label: 'Garden planner' },
-  { href: '/products', label: 'Garden products' },
   { href: '/partnership', label: 'About the consortium' },
   { href: '#inquire', label: 'Contact' },
 ];
@@ -109,11 +108,11 @@ export const MinimalFooter: React.FC = () => {
             </div>
             <a href="tel:+919895397559">
               <Phone className="h-4 w-4" aria-hidden="true" />
-              Call AGES: +91 XX XXX XXXXX
+              Call AGES: +91 98953 97559
             </a>
             <a href="tel:+919446394165">
               <Phone className="h-4 w-4" aria-hidden="true" />
-              Call Thanal Landscapes: +91 XX XXX XXXXX
+              Call Thanal Landscapes: +91 94463 94165
             </a>
             <a href="mailto:thanaltvm@gmail.com">
               <Mail className="h-4 w-4" aria-hidden="true" />

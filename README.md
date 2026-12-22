@@ -76,9 +76,9 @@ and project photos:
 ### Option B: Permanent File Replacement in VS Code
 Place your media files directly in the `/public` folder:
 - **Company Logo**: `/public/images/logo.png` (or `/public/images/logo.svg`)
-- **Desktop Hero Video**: `/public/videos/tropical-garden-broll-720p.mp4`
+- **Desktop Hero Video**: `/public/videos/pixabay-lawn-mowing-361912.mp4`
 - **Mobile Hero Video**: `/public/videos/tropical-garden-mobile-360p.mp4`
-- **Video Poster**: `/public/videos/tropical-garden-broll-poster.jpeg`
+- **Desktop Video Poster**: `/public/videos/pixabay-lawn-mowing-361912-poster.jpg`
 - **Mobile Video Poster**: `/public/videos/tropical-garden-mobile-poster.jpeg`
 - **Project Showcase Photos**: `/public/images/projects/villa1.jpg`, etc.
 
@@ -86,22 +86,19 @@ Any file placed inside `/public` is automatically served at the root URL (e.g. `
 
 The partnership page is available at `/partnership`. It uses the official AGES
 logo from [agesindia.org](https://www.agesindia.org/) and summarizes the
-collaboration scope and roles described in the consortium agreement. The
-product catalog is available at `/products`.
-The product page currently contains reference-only pots and grass listings,
-category filters, a cart and a checkout form. Reference prices are illustrative
-and cannot be paid. Razorpay checkout is gated off until the product catalog and
-prices are confirmed and the server-side payment configuration is enabled.
+collaboration scope and roles described in the consortium agreement. The former
+`/products` route redirects to the homepage.
 
-The desktop hero plays Tony Flanagan's looping 720p clip from
-[Pexels](https://www.pexels.com/video/b-roll-10-20737732/). At viewport widths
-up to 700px, it switches to Alex Ohan's portrait
+The desktop hero uses BlenderTimer's lawn-mowing clip from
+[Pixabay](https://pixabay.com/videos/lawn-mower-mowing-grass-lawn-man-361912/),
+which is marked free under the
+[Pixabay Content License](https://pixabay.com/service/license-summary/). At
+viewport widths up to 700px, it switches to Alex Ohan's portrait
 [greenhouse garden clip](https://www.pexels.com/video/lush-indoor-garden-walkway-in-greenhouse-34729827/)
-at 360x640. Both videos are used under the
-[Pexels License](https://www.pexels.com/license/), are muted, and play inline.
-Each uses a still from its own clip as its loading poster or when reduced motion
-is enabled; an uploaded custom poster overrides both. No project-photo
-carousel appears in the hero.
+at 360x640 under the [Pexels License](https://www.pexels.com/license/). Both
+videos are muted and play inline. Each uses a still from its own clip as its
+loading poster or when reduced motion is enabled; an uploaded custom poster
+overrides both. No project-photo carousel appears in the hero.
 
 ---
 

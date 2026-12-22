@@ -1,7 +1,9 @@
 {
+  "redirects": [
+    { "source": "/products", "destination": "/", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/partnership", "destination": "/" },
-    { "source": "/products", "destination": "/" },
     { "source": "/estimate", "destination": "/" },
     { "source": "/services", "destination": "/" },
     { "source": "/projects", "destination": "/" },

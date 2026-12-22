@@ -8,10 +8,10 @@ interface MinimalHeroProps {
   onContact: () => void;
 }
 
-const DESKTOP_HERO_VIDEO = '/videos/tropical-garden-broll-720p.mp4';
+const DESKTOP_HERO_VIDEO = '/videos/pixabay-lawn-mowing-361912.mp4';
 const MOBILE_HERO_VIDEO = '/videos/tropical-garden-mobile-360p.mp4';
 const MOBILE_HERO_VIDEO_POSTER = '/videos/tropical-garden-mobile-poster.jpeg';
-const DESKTOP_HERO_VIDEO_POSTER = '/videos/tropical-garden-broll-poster.jpeg';
+const DESKTOP_HERO_VIDEO_POSTER = '/videos/pixabay-lawn-mowing-361912-poster.jpg';
 
 export const MinimalHero: React.FC<MinimalHeroProps> = ({
   onExploreProjects,

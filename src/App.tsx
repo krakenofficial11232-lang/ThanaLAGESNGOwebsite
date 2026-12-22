@@ -13,7 +13,6 @@ import { LandscapeStudio } from './components/LandscapeStudio';
 import { MinimalContact } from './components/MinimalContact';
 import { MinimalFooter } from './components/MinimalFooter';
 import { PartnershipPage } from './components/PartnershipPage';
-import { ProductsPage } from './components/ProductsPage';
 import { GardenAssistantWidget } from './components/GardenAssistantWidget';
 import { LandscapePhoto } from './data/photos';
 import { sectionIdByPath } from './data/sectionRoutes';
@@ -32,6 +31,12 @@ export default function App() {
   useEffect(() => {
     const scrollToCurrentRoute = () => {
       const pathname = window.location.pathname.replace(/\/+$/, '') || '/';
+      if (pathname === '/products') {
+        window.history.replaceState(null, '', '/');
+        window.scrollTo({ top: 0, behavior: 'instant' });
+        return;
+      }
+
       const sectionId = sectionIdByPath[pathname];
 
       if (sectionId) {
@@ -82,15 +87,6 @@ export default function App() {
 
   if (window.location.pathname.replace(/\/+$/, '') === '/partnership') {
     return <PartnershipPage />;
-  }
-
-  if (window.location.pathname.replace(/\/+$/, '') === '/products') {
-    return (
-      <>
-        <ProductsPage />
-        <GardenAssistantWidget />
-      </>
-    );
   }
 
   return (

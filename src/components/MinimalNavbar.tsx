@@ -6,7 +6,6 @@ import {
   ArrowUpRight,
   ChevronDown,
   Handshake,
-  Package,
 } from 'lucide-react';
 
 interface MinimalNavbarProps {
@@ -33,6 +32,13 @@ export const MinimalNavbar: React.FC<MinimalNavbarProps> = ({
   const handleNavClick = (id: string) => {
     window.history.pushState(null, '', sectionPathById[id] ?? '/');
     onNavigateToSection(id);
+    const destination = document.getElementById(id);
+    const focusTarget =
+      destination?.querySelector('h1, h2') ?? destination;
+    if (focusTarget instanceof HTMLElement) {
+      focusTarget.tabIndex = -1;
+      focusTarget.focus({ preventScroll: true });
+    }
     setMobileMenuOpen(false);
     if (exploreMenuRef.current) exploreMenuRef.current.open = false;
   };
@@ -126,18 +132,6 @@ export const MinimalNavbar: React.FC<MinimalNavbarProps> = ({
             <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
           </a>
 
-          <a
-            href="/products"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="site-header-partnership-action"
-            aria-label="View garden products in a new tab"
-          >
-            <Package className="h-4 w-4" aria-hidden="true" />
-            <span>Products</span>
-            <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-          </a>
-
           <button
             type="button"
             onClick={() => handleNavClick('inquire')}
@@ -160,17 +154,6 @@ export const MinimalNavbar: React.FC<MinimalNavbarProps> = ({
             <Handshake className="h-3.5 w-3.5" aria-hidden="true" />
             <span>Consortium</span>
           </a>
-          <a
-            href="/products"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="site-header-partnership-mobile"
-            aria-label="View garden products in a new tab"
-          >
-            <Package className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>Products</span>
-          </a>
-
           <button
             type="button"
             onClick={() => setMobileMenuOpen((open) => !open)}
@@ -217,7 +200,7 @@ export const MinimalNavbar: React.FC<MinimalNavbarProps> = ({
               href="tel:+919446394165"
               className="text-xs font-semibold text-stone-800 dark:text-stone-200"
             >
-              <span>Call Thanal: +91 XX XXX XXXXX</span>
+              <span>Call Thanal: +91 94463 94165</span>
             </a>
 
             <a
